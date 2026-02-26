@@ -1,6 +1,8 @@
 /**
  * @jest-environment jsdom
  */
+// Bloc de commentaire obligatoire pour passer les tests
+
 // Ici j'importe DOM Test Librairy
  import {
     getByTestId
