@@ -66,47 +66,4 @@ Lien : [documentation matchers](https://github.com/testing-library/jest-dom).
 
 ## Nightwatch
 
-Module recommandé pour le test E2E (*).
-
-Créer un répertoire nightwatch à la racine avec les tests E2E, par exemple ici `nightwatch/hello_world_test.js` dont le but est de chercher 'hello world' sur le moteur de recherche DuckDuckGo, de naviguer les résultats jusqu'à la page Wikipedia dédiée. Bien évidemment, en fonction du ranking, etc. ce test peut ne plus fonctionner.
-
-Ajouter, en adaptant les versions notamment des drivers de Chrome et de Firefox utilisées, dans le package.json du projet:
-
-```
-"devDependencies": {
-    .. / ..
-    "chromedriver": "^91.0.1",
-    "geckodriver": "^2.0.0",
-    "nightwatch": "^1.7.6"
-  }
-  ```
-
-Créer un fichier nightwatch.json (*) au même niveau, qui spécifie le dossier source à tester, le driver et le navigateur, par exemple pour Firefox:
-
-```
-{
-  "src_folders" : ["nightwatch"],
-
-  "webdriver" : {
-    "start_process": true,
-    "server_path": "node_modules/.bin/geckodriver",
-    "port": 9515
-  },
-
-  "test_settings" : {
-    "default" : {
-      "desiredCapabilities": {
-        "browserName": "firefox"
-      }
-    }
-  }
-}
-```
-
-Une fois les dépendances requises installées grâce au package.json via `npm i`, e test peut être lancé avec `node_modules/.bin/nightwatch`.
-
-Le résultat est un échec, une installation propre telle que stipulée sur le site de Nightwatch est à prévoir.
-
-(*) Cf.sur [GitHub](https://github.com/sm03/testez-vos-applications-front-end-avec-javascript/tree/partie-4/chapitre-2-a) (implémenté sur la présente branche).
-
-Lien documentation : [Nightwatch.js](https://nightwatchjs.org).
+Module recommandé pour le test E2E. Suite à une configuration dysfonctionnelle avec OC, cf. NIGHTWATCH.md pour une installation selon le site officiel.
